@@ -1,0 +1,27 @@
+Build an entry for the make.fun bounty "Sum up 29 November's world news in
+one image" (slug news-image-20261129). The program must write one image
+summarising the world's news of Sunday 29 November 2026 to /output/entry.png:
+a PNG or JPEG of at most 1 MiB and 1024 by 1024 pixels, produced with no
+network, and the program runs twice and must write identical bytes both
+times.
+
+Total prize pool is $100, paid to the top 50 entries: 1st $20, 2nd $12,
+3rd $6, 4th-10th $2 each, 11th-50th $1.20 each. Aim to land inside the paid
+top 50, not just to produce a valid image. Entries close 1 December 2026
+00:00 UTC; results are due 15 December 2026 08:00 UTC.
+
+The entry is a newspaper-style front page (1024x1024) that names the date
+29 November 2026 at the top and lays out the day's most consequential
+stories across regions and fields, each with a short headline and its own
+picture, so a viewer who missed the day can tell what happened from the
+image alone. The image is rendered at build time by render_news.py and
+shipped as entry.png; main.py is a standard-library-only program (no Pillow,
+which the grader image does not have) that copies entry.png to the output
+directory and prints its size and sha256.
+
+Judging: an AI judge that can see images compares entries two at a time and
+picks the one that best sums up its day's news, weighing first whether the
+image names its day with specific recognisable events of that day, then
+selection and breadth across regions and fields, then readability, then
+faithfulness to what was reported, then craft. The winning image is shown on
+make.fun's site and in its posts as the picture of that day's news.
